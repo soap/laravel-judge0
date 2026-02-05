@@ -1,12 +1,12 @@
 <?php
 
-namespace VendorName\Skeleton\Commands;
+namespace Soap\Judge0\Commands;
 
 use Illuminate\Console\Command;
 
-class SkeletonCommand extends Command
+class Judge0Command extends Command
 {
-    public $signature = 'skeleton';
+    public $signature = 'laravel-judge0';
 
     public $description = 'My command';
 
